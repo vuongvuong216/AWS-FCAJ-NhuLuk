@@ -10,9 +10,7 @@ Xin chào! Mình là **H Như Lưk**, hiện đang là sinh viên ngành **Công
 
 ## Xem trực tiếp
 
-Ghé thăm website của mình tại đây nhé:  
-https://nhuluk.github.io/AWS-FCJ/ 🎉
-
+Ghé thăm website của mình tại đây nhé:  **[https://github.com/vuongvuong216/AWS-FCAJ-NhuLuk](https://github.com/vuongvuong216/AWS-FCAJ-NhuLuk)**
 ## Có gì trong đây?
 
 Website được chia thành các phần sau để các bạn dễ theo dõi:
